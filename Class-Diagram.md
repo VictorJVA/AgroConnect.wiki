@@ -1,1 +1,1 @@
-![camion_agri drawio (2)](https://github.com/user-attachments/assets/950bc397-b223-4969-aee1-dbd5ebcc32b9)
+![camion_agri drawio (3)](https://github.com/user-attachments/assets/02c7c086-17f7-49e3-ae76-45097a3750b4)
