@@ -1,1 +1,2 @@
 # Programming style guide
+Todas nuestras views en django tienen que estar dentro de una clase view. Todos los nombres de las clases tienen que iniciar en mayuscula. Cada nombre de clase tiene que ser descriptivo sobre si mismo.
